@@ -1,0 +1,11 @@
+name: "EasyProxy"
+description: "Home Assistant easyproxy add-on!"
+version: "1.0.0"
+slug: "easy_proxy"
+init: false
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
